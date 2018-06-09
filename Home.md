@@ -4,5 +4,5 @@ This wiki will show you all of the code for CrosStrap. I used the last "s-S" in 
 
 ## Lessons:
 - Lesson 1: [Basic Codes](/GameAdventure/CrosStrap/wiki/Lesson-1:-Basic-Codes)
-- Lesson 2: Block Codes (Coming Soon!!!)
+- Lesson 2: [Block Codes](/GameAdventure/CrosStrap/wiki/Lesson-2:-Block-Codes)
 - Lesson 3: Advance Codes (Coming Soon!!!)
