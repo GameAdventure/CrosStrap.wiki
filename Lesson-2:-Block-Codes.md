@@ -27,7 +27,7 @@ The # means 1 or 2 as well in the example.
 </footer>
 ```
 
-# Block Codes: Section(tag)
+## Block Codes: Section(tag)
 **Description:** A section is almost like a footer almost but it can be anywhere on the page. A section is almost like a content block except it goes across the screen. Same with the footer tag as well.
 ```
 <section>
