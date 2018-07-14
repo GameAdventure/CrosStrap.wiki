@@ -38,3 +38,5 @@ The # means 1 or 2 as well in the example.
 ***
 
 And that is the end of lesson 2: Block codes. In the next lesson we will talk about advance codes.
+
+[Next Lesson](https://github.com/GameAdventure/CrosStrap/wiki/Lesson-3:-Advance-Codes)
