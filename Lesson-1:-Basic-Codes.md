@@ -24,3 +24,4 @@ hopefully.
 ***
 
 That is all of the basic codes for CrosStrap. In lesson 2 we(I) will talk to you about Block codes A.K.A Content Blocks.
+[Next Lesson](https://github.com/GameAdventure/CrosStrap/wiki/Lesson-2:-Block-Codes)
